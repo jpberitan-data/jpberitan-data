@@ -6,15 +6,18 @@ Analista de datos en el área comercial, en Montevideo. Armo tableros en Power B
 
 Vengo de la operación: soy ingeniero mecánico, trabajé en logística y mejora continua (Lean), y hoy estudio la Licenciatura en Economía. Por eso me interesan los números que explican cómo funciona un negocio, y también una economía.
 
-## Proyectos
+## Proyectos: serie «Kilos y pesos»
 
-Todos usan datos públicos, con la fuente citada, el modelo, las medidas DAX y los scripts de limpieza.
+Seis tableros con datos públicos, con la fuente citada, el modelo, las medidas DAX y los scripts de limpieza. Cada uno desarma un total que parece simple.
 
-| Proyecto | Pregunta | Qué tiene |
+| Capítulo | Proyecto | Pregunta |
 |---|---|---|
-| [Ventas de un comercio online](https://github.com/jpberitan-data/ventas-retail-online) | ¿El negocio crece por más clientes o por más ticket? | RFM, cohortes, recompra, Pareto de productos |
-| [Exportaciones de carne de Uruguay](https://github.com/jpberitan-data/exportaciones-carne-uruguay) | ¿Uruguay exporta más carne o la vende mejor, y a quién? | Precio por tonelada, destinos, 45 años de datos de INAC |
-| [Inflación de alimentos en Uruguay](https://github.com/jpberitan-data/inflacion-alimentos-uruguay) | ¿Qué rubros empujan la inflación? | Incidencias por división y clase, datos del INE |
+| 1 | [Exportaciones de carne de Uruguay](https://github.com/jpberitan-data/exportaciones-carne-uruguay) | ¿El récord de 2025 fue de toneladas o de precio? |
+| 2 | [Inflación de alimentos en Uruguay](https://github.com/jpberitan-data/inflacion-alimentos-uruguay) | ¿Qué empuja la inflación, y por qué la carne? |
+| 3 | [Del puerto al súper](https://github.com/jpberitan-data/del-puerto-al-super) | Si afuera pagan más por la carne, ¿acá la pagamos más cara? |
+| 4 | [Ventas de un comercio online](https://github.com/jpberitan-data/ventas-retail-online) | ¿Creció por más pedidos o por más ticket? |
+| 5 | [Concentración de compradores](https://github.com/jpberitan-data/concentracion-de-compradores) | ¿Cuánto se depende de los clientes más grandes? |
+| 6 | [Plantilla de precio, volumen y mezcla](https://github.com/jpberitan-data/plantilla-precio-volumen-mezcla) | ¿Cómo desarmar cualquier total en tres efectos? |
 
 ## Herramientas
 
