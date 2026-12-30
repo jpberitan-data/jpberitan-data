@@ -25,4 +25,4 @@ Power BI (DAX, Power Query) · Python (pandas) · SQL · Excel avanzado · Table
 
 ## Contacto
 
-[LinkedIn](https://www.linkedin.com/in/jpberitan-data/)
+[LinkedIn](https://www.linkedin.com/in/jpberitan-data/) · https://beritandatos.com · juanpablo@beritandatos.com
