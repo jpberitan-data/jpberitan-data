@@ -19,7 +19,7 @@ Seis tableros con datos públicos, con la fuente citada, el modelo, las medidas 
 | 5 | [Concentración de compradores](https://github.com/jpberitan-data/concentracion-de-compradores) | ¿Cuánto se depende de los clientes más grandes? |
 | 6 | [Plantilla de precio, volumen y mezcla](https://github.com/jpberitan-data/plantilla-precio-volumen-mezcla) | ¿Cómo desarmar cualquier total en tres efectos? |
 
-Casos completos con SQL en BigQuery, con negocios inventados: [ferretería](https://github.com/jpberitan-data/caso-ferreteria-bigquery-powerbi), [hamburguesería](https://github.com/jpberitan-data/caso-hamburgueseria-bigquery-powerbi), [el pedido que vuelve](https://github.com/jpberitan-data/caso-pedido-que-vuelve-bigquery-powerbi) y [plata dormida en stock](https://github.com/jpberitan-data/caso-stock-dormido-bigquery-powerbi).
+Casos completos con SQL en BigQuery, con negocios inventados: [ferretería](https://github.com/jpberitan-data/caso-ferreteria-bigquery-powerbi), [hamburguesería](https://github.com/jpberitan-data/caso-hamburgueseria-bigquery-powerbi), [el pedido que vuelve](https://github.com/jpberitan-data/caso-pedido-que-vuelve-bigquery-powerbi), [plata dormida en stock](https://github.com/jpberitan-data/caso-stock-dormido-bigquery-powerbi) y [de la planilla a SQL](https://github.com/jpberitan-data/de-la-planilla-a-sql-distribuidora).
 
 ## Herramientas
 
